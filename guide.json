@@ -1,13 +1,63 @@
 {
   "metadata": {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "title": "ACC Ferrari 296 GT3 Cornering Setup Guide",
     "description": "Professional setup recommendations for Ferrari 296 GT3 in Assetto Corsa Competizione",
     "car": "Ferrari 296 GT3",
     "game": "Assetto Corsa Competizione",
     "author": "MechanicGuy Community",
     "created": "2026-07-01",
+    "updated": "2026-07-02",
     "format": "rules-and-definitions"
+  },
+  "generalSection": {
+    "brakeBias": {
+      "parameter": "Brake Bias",
+      "effects": {
+        "forward": "Safer braking, more entry understeer, prevents oversteer on trail braking",
+        "rearward": "More rotation capability, less stable, risk of rear lockup"
+      },
+      "range": "60.0% - 65.0%"
+    },
+    "arbBalance": {
+      "parameter": "ARB Balance (Front vs Rear)",
+      "effects": {
+        "frontSofter": "More rotation, less front grip",
+        "rearSofter": "More traction, reduces rotation tendency"
+      },
+      "strategy": "Balance between entry rotation and exit traction"
+    },
+    "rake": {
+      "parameter": "Rake (Ride Height Difference)",
+      "effects": {
+        "moreRake": "Rear higher = more rotation, more aero balance forward",
+        "lessRake": "More stability, less rotation tendency"
+      },
+      "adjustment": "1-2 mm increments"
+    },
+    "diffPreload": {
+      "parameter": "Differential Preload",
+      "effects": {
+        "lower": "Easier rotation mid-corner, inside wheel slips freely off-throttle (40-60 Nm)",
+        "higher": "More traction on exit, better acceleration stability (80-100 Nm)"
+      },
+      "range": "40 - 100 Nm"
+    },
+    "tyrePressures": {
+      "parameter": "Tyre Pressures",
+      "effects": {
+        "slightlyLower": "More mechanical grip, better compliance"
+      },
+      "note": "Fine-tune in 0.1 bar increments after aero setup is complete"
+    },
+    "tcAndEngineMap": {
+      "parameter": "TC & Engine Map",
+      "effects": {
+        "higherTC": "Masks oversteer tendency but slows exit performance",
+        "lowerTC": "Better throttle response but requires more rotation balance"
+      },
+      "adjustment": "Set once mechanical grip is balanced"
+    }
   },
   "recommendationDefinitions": {
     "entry_us_toe_front": {
