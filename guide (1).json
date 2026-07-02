@@ -1,0 +1,1288 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "title": "ACC Ferrari 296 GT3 Cornering Setup Guide",
+    "description": "Professional setup recommendations for Ferrari 296 GT3 in Assetto Corsa Competizione",
+    "car": "Ferrari 296 GT3",
+    "game": "Assetto Corsa Competizione",
+    "author": "MechanicGuy Community",
+    "created": "2026-07-01"
+  },
+  "recommendations": [
+    {
+      "id": "entry_us_toe_front",
+      "category": "Geometry",
+      "setting_name": "Front Toe Out",
+      "display_name": "Increase Front Toe Out",
+      "description": "Increases toe-out at the front axle for sharper turn-in response",
+      "applicable_scenarios": [
+        "entry_understeer_low",
+        "entry_understeer_high"
+      ],
+      "priority": 1,
+      "effectiveness": 8,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase toe-out",
+        "range": "-0.1 to -0.2 total",
+        "units": "degrees"
+      },
+      "hint": "Front toe-out makes the front end respond faster to steering input. Helps the car bite into corners more aggressively. Typical range for 296 GT3 is -0.15\u00b0 to -0.25\u00b0.",
+      "trade_offs": "Too much toe-out can reduce straight-line stability and increase tire wear.",
+      "mechanics": "Turn-in understeer happens when the front tires can't generate enough lateral grip during the initial steering input phase."
+    },
+    {
+      "id": "entry_us_brake_bias",
+      "category": "Electronics",
+      "setting_name": "Brake Bias",
+      "display_name": "Shift Brake Bias Rearward",
+      "description": "Reduces front brake load to help front grip after trail braking",
+      "applicable_scenarios": [
+        "entry_understeer_low",
+        "entry_understeer_high"
+      ],
+      "priority": 2,
+      "effectiveness": 7,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Shift rearward (decrease front %)",
+        "range": "62.0% to 63.0%",
+        "units": "percentage"
+      },
+      "hint": "Moving brake bias rearward transfers less load to the front tires under braking, helping them maintain grip for turn-in. Small adjustments (0.5-1.0%) are usually sufficient.",
+      "trade_offs": "Excessive rearward bias can cause rear lockup or oversteer under heavy braking.",
+      "mechanics": "Front braking load transfers weight to the front, unloading the rear and making turn-in heavier."
+    },
+    {
+      "id": "entry_us_bump_damping_front",
+      "category": "Suspension",
+      "setting_name": "Front Bump Damping",
+      "display_name": "Soften Front Bump Damping",
+      "description": "Reduces bump damping stiffness to help front grip when brake is released",
+      "applicable_scenarios": [
+        "entry_understeer_low",
+        "entry_understeer_high"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "Small incremental decreases",
+        "units": "N/mm or percentage"
+      },
+      "hint": "Softer bump damping allows the front suspension to comply more during the brake release transition, helping the front tires load and grip better.",
+      "trade_offs": "Too soft bump damping can cause the car to become unsettled over bumps and hurt mid-corner grip.",
+      "mechanics": "Bump damping controls how quickly the suspension compresses. Too stiff makes it harder for tires to maintain contact during dynamic load changes."
+    },
+    {
+      "id": "entry_us_arb_front",
+      "category": "Suspension",
+      "setting_name": "Front Anti-Roll Bar (ARB)",
+      "display_name": "Soften Front ARB",
+      "description": "Reduces front anti-roll bar stiffness for better initial turn-in grip",
+      "applicable_scenarios": [
+        "entry_understeer_low",
+        "entry_understeer_high"
+      ],
+      "priority": 4,
+      "effectiveness": 7,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "1-2 clicks or settings",
+        "units": "Spring rate or clicks"
+      },
+      "hint": "A softer front ARB allows the outside front tire to carry more load during turn-in, improving grip response at the front.",
+      "trade_offs": "Too soft front ARB increases body roll and can hurt mid-corner and corner-exit performance.",
+      "mechanics": "The ARB (sway bar) resists body roll. Softening it allows the outside wheel to load more, improving grip when turning."
+    },
+    {
+      "id": "entry_us_diff_preload",
+      "category": "Differential",
+      "setting_name": "Diff Preload",
+      "display_name": "Decrease Differential Preload",
+      "description": "Reduces differential preload to allow better off-throttle rotation during turn-in",
+      "applicable_scenarios": [
+        "entry_understeer_low",
+        "entry_understeer_high"
+      ],
+      "priority": 5,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease",
+        "range": "80 Nm to 60 Nm",
+        "units": "Nm (Newton-meters)"
+      },
+      "hint": "Lower preload reduces lock, allowing the inside wheel to spin freely off-throttle. This helps rotate the car during turn-in.",
+      "trade_offs": "Too low preload can make the car unstable on power and reduce traction out of corners.",
+      "mechanics": "Differential preload controls how much the diff locks at the start. Lower values favor rotation; higher values favor traction."
+    },
+    {
+      "id": "entry_us_ride_height",
+      "category": "Aerodynamics",
+      "setting_name": "Ride Height Balance",
+      "display_name": "Adjust Ride Height (Lower Front or Raise Rear)",
+      "description": "Shifts aerodynamic balance forward to increase front downforce",
+      "applicable_scenarios": [
+        "entry_understeer_low",
+        "entry_understeer_high"
+      ],
+      "priority": 6,
+      "effectiveness": 5,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Lower front or raise rear",
+        "range": "1-2 mm adjustments",
+        "units": "mm"
+      },
+      "hint": "Lowering the front ride height or raising the rear increases front downforce, helping the front tires grip better during turn-in.",
+      "trade_offs": "Too much front aero can cause overheating and reduce overall stability. Be subtle.",
+      "mechanics": "Ride height affects aero balance. Lower front means more front wing angle and more downforce."
+    },
+    {
+      "id": "midcorner_us_arb",
+      "category": "Suspension",
+      "setting_name": "ARB Balance (Front vs Rear)",
+      "display_name": "Soften Front or Stiffen Rear ARB",
+      "description": "Adjusts anti-roll bar balance to reduce mid-corner understeer",
+      "applicable_scenarios": [
+        "apex_understeer_low",
+        "apex_understeer_high"
+      ],
+      "priority": 1,
+      "effectiveness": 8,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Soften front ARB or stiffen rear ARB",
+        "range": "1-3 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Mid-corner understeer means the front is washing out at mid-speed with throttle. Softening front ARB or stiffening rear ARB helps the car rotate.",
+      "trade_offs": "Too soft front can destabilize entry. Too stiff rear can cause oversteer or instability.",
+      "mechanics": "Softer front = more front roll = less front grip. Stiffer rear = less rear roll = more rear rotation. Balance these effects."
+    },
+    {
+      "id": "midcorner_us_ride_height_rear",
+      "category": "Aerodynamics",
+      "setting_name": "Rear Ride Height",
+      "display_name": "Raise Rear Ride Height",
+      "description": "Increases rear aero balance and rotation through increased rear downforce",
+      "applicable_scenarios": [
+        "apex_understeer_low",
+        "apex_understeer_high"
+      ],
+      "priority": 2,
+      "effectiveness": 7,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Raise",
+        "range": "1-2 mm",
+        "units": "mm"
+      },
+      "hint": "Raising the rear reduces rear wing angle and rear downforce, shifting aero balance to the front. This can help rotation if the car is too stable.",
+      "trade_offs": "Too much rear height increase can reduce rear stability and rear grip.",
+      "mechanics": "Higher rear ride height = less rear downforce = nose-heavy aero balance = better rotation."
+    },
+    {
+      "id": "midcorner_us_toe_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Toe-In",
+      "display_name": "Reduce Rear Toe-In",
+      "description": "Decreases rear toe-in to improve mid-corner rotation",
+      "applicable_scenarios": [
+        "apex_understeer_low",
+        "apex_understeer_high"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Reduce toe-in",
+        "range": "+0.15\u00b0 to +0.10\u00b0",
+        "units": "degrees"
+      },
+      "hint": "Less rear toe-in makes the rear tires point more straight, reducing stability but improving rotation. Typical range is +0.05\u00b0 to +0.20\u00b0.",
+      "trade_offs": "Too little rear toe can make the car unstable on power and hurt straight-line stability.",
+      "mechanics": "Rear toe-in stiffens the car. Reducing it softens the rear and helps rotation."
+    },
+    {
+      "id": "midcorner_us_diff_preload",
+      "category": "Differential",
+      "setting_name": "Diff Preload",
+      "display_name": "Lower Differential Preload",
+      "description": "Reduces preload for better off-throttle rotation and mid-corner response",
+      "applicable_scenarios": [
+        "apex_understeer_low",
+        "apex_understeer_high"
+      ],
+      "priority": 4,
+      "effectiveness": 7,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease",
+        "range": "60 Nm to 40 Nm",
+        "units": "Nm"
+      },
+      "hint": "Lower preload allows the inside wheel to spin more freely, especially helpful off-throttle. This promotes rotation mid-corner.",
+      "trade_offs": "Too low preload hurts acceleration and power-down performance.",
+      "mechanics": "Preload is the baseline lock amount. Lower values = less lock = more rotation but less traction."
+    },
+    {
+      "id": "midcorner_us_camber",
+      "category": "Geometry",
+      "setting_name": "Camber Angle",
+      "display_name": "Adjust Camber (Front/Rear)",
+      "description": "Optimizes camber for mid-corner grip and rotation",
+      "applicable_scenarios": [
+        "apex_understeer_low",
+        "apex_understeer_high"
+      ],
+      "priority": 5,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase negative camber (or reduce to spec)",
+        "range": "Front: -3.5\u00b0 to -4.0\u00b0 | Rear: -2.0\u00b0 to -2.5\u00b0",
+        "units": "degrees"
+      },
+      "hint": "More negative front camber loads the outside tire better during cornering. More negative rear camber does the same at the rear.",
+      "trade_offs": "Too much camber increases tire wear and can reduce straight-line performance.",
+      "mechanics": "Camber is tire lean angle. Negative camber loads the outside edge during cornering, improving grip."
+    },
+    {
+      "id": "midcorner_us_spring_front",
+      "category": "Suspension",
+      "setting_name": "Front Spring Rate",
+      "display_name": "Soften Front Spring",
+      "description": "Reduces front spring stiffness to allow better mid-corner grip",
+      "applicable_scenarios": [
+        "apex_understeer_low",
+        "apex_understeer_high"
+      ],
+      "priority": 6,
+      "effectiveness": 5,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "Small decrements",
+        "units": "N/mm"
+      },
+      "hint": "Softer front springs allow the front suspension to comply and grip better during sustained cornering.",
+      "trade_offs": "Too soft springs hurt transient response and can cause excessive dive under braking.",
+      "mechanics": "Spring rate controls suspension compliance. Softer = more compliance = better grip over mid-corner bumps."
+    },
+    {
+      "id": "exit_us_toe_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Toe-In",
+      "display_name": "Reduce Rear Toe-In",
+      "description": "Decreases rear toe to improve corner exit rotation",
+      "applicable_scenarios": [
+        "exit_understeer_low",
+        "exit_understeer_high"
+      ],
+      "priority": 2,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Reduce toe-in",
+        "range": "+0.15\u00b0 to +0.10\u00b0",
+        "units": "degrees"
+      },
+      "hint": "Less rear toe-in softens the rear, allowing it to rotate more freely on power.",
+      "trade_offs": "Too little toe hurts stability and straight-line grip.",
+      "mechanics": "Rear toe-in stiffens the rear and prevents rotation. Reducing it softens response."
+    },
+    {
+      "id": "exit_us_tc1",
+      "category": "Electronics",
+      "setting_name": "Traction Control Level 1 (TC1)",
+      "display_name": "Reduce TC1 Setting",
+      "description": "Lowers traction control to allow more rear slip and rotation",
+      "applicable_scenarios": [
+        "exit_understeer_low",
+        "exit_understeer_high"
+      ],
+      "priority": 3,
+      "effectiveness": 7,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease",
+        "range": "4 to 3 (or -1 click)",
+        "units": "Level or clicks"
+      },
+      "hint": "Lower TC1 reduces intervention when wheels slip, letting you rotate the car more aggressively on exit.",
+      "trade_offs": "Too low TC can cause wheelspin and loss of traction.",
+      "mechanics": "TC1 controls how much engine power is cut when wheels slip. Lower = less intervention = more rotation possible."
+    },
+    {
+      "id": "exit_us_arb_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Anti-Roll Bar (ARB)",
+      "display_name": "Soften Rear ARB",
+      "description": "Reduces rear ARB stiffness to allow better exit rotation",
+      "applicable_scenarios": [
+        "exit_understeer_low",
+        "exit_understeer_high"
+      ],
+      "priority": 4,
+      "effectiveness": 5,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "1-2 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Softer rear ARB allows more inside wheel load, promoting rotation.",
+      "trade_offs": "Too soft rear ARB reduces stability and can cause oversteer.",
+      "mechanics": "Softer ARB = more roll = more inside wheel load = better rotation but less stability."
+    },
+    {
+      "id": "exit_us_bump_damping_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Bump Damping",
+      "display_name": "Soften Rear Bump Damping",
+      "description": "Reduces rear bump damping for better traction on power application",
+      "applicable_scenarios": [
+        "exit_understeer_low",
+        "exit_understeer_high"
+      ],
+      "priority": 5,
+      "effectiveness": 5,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "Small incremental decreases",
+        "units": "N/mm or percentage"
+      },
+      "hint": "Softer rear bump damping lets the rear suspension load up quickly when you apply power, improving traction.",
+      "trade_offs": "Too soft makes the car unsettled over bumps.",
+      "mechanics": "Bump damping controls compression speed. Too stiff prevents the suspension from loading quickly on power."
+    },
+    {
+      "id": "exit_us_spring_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Spring Rate",
+      "display_name": "Soften Rear Spring",
+      "description": "Reduces rear spring stiffness for smoother power application and rotation",
+      "applicable_scenarios": [
+        "exit_understeer_low",
+        "exit_understeer_high"
+      ],
+      "priority": 6,
+      "effectiveness": 5,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "Small decrements",
+        "units": "N/mm"
+      },
+      "hint": "Softer rear springs help the rear load up and grip better during power application.",
+      "trade_offs": "Too soft reduces stability and can cause oversteer.",
+      "mechanics": "Spring rate controls suspension stiffness. Softer = more compliance = better grip over bumps."
+    },
+    {
+      "id": "entry_os_brake_bias",
+      "category": "Electronics",
+      "setting_name": "Brake Bias",
+      "display_name": "Move Brake Bias Forward",
+      "description": "Shifts brake bias forward to increase front braking load and reduce oversteer on entry",
+      "applicable_scenarios": [
+        "entry_oversteer_low",
+        "entry_oversteer_high"
+      ],
+      "priority": 1,
+      "effectiveness": 8,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase (move forward)",
+        "range": "+0.5 to +1.0%",
+        "units": "percentage"
+      },
+      "hint": "More front braking load transfers weight forward, loading the front tires and reducing rear lift that causes oversteer.",
+      "trade_offs": "Too much forward bias can cause front lockup.",
+      "mechanics": "Brake bias controls front/rear braking split. More front = more front load = less rear oversteer."
+    },
+    {
+      "id": "entry_os_diff_preload",
+      "category": "Differential",
+      "setting_name": "Diff Preload",
+      "display_name": "Increase Differential Preload",
+      "description": "Increases lock to reduce rotation and tighten the car during entry",
+      "applicable_scenarios": [
+        "entry_oversteer_low",
+        "entry_oversteer_high"
+      ],
+      "priority": 2,
+      "effectiveness": 7,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase",
+        "range": "Small increments",
+        "units": "Nm"
+      },
+      "hint": "Higher preload locks the diff more, reducing inside wheel spin and promoting stability.",
+      "trade_offs": "Too high preload makes the car sluggish and hurts rotation mid-corner.",
+      "mechanics": "Higher preload = more lock = more stability = less rotation."
+    },
+    {
+      "id": "entry_os_toe_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Toe-In",
+      "display_name": "Add More Rear Toe-In",
+      "description": "Increases rear toe-in to stiffen the rear and reduce oversteer",
+      "applicable_scenarios": [
+        "entry_oversteer_low",
+        "entry_oversteer_high"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase toe-in",
+        "range": "+0.15\u00b0 to +0.25\u00b0",
+        "units": "degrees"
+      },
+      "hint": "More rear toe-in stiffens the rear axle, reducing rotational tendency.",
+      "trade_offs": "Too much toe hurts rotation mid-corner and increases tire wear.",
+      "mechanics": "Toe-in stiffens the rear. More toe = stiffer = less rotation."
+    },
+    {
+      "id": "entry_os_arb_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Anti-Roll Bar (ARB)",
+      "display_name": "Soften Rear ARB",
+      "description": "Reduces rear ARB to lower rear grip and mitigate oversteer tendency",
+      "applicable_scenarios": [
+        "entry_oversteer_low",
+        "entry_oversteer_high"
+      ],
+      "priority": 4,
+      "effectiveness": 5,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "1-2 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Softer rear ARB allows more roll, reducing rear grip and mitigating oversteer.",
+      "trade_offs": "Too soft causes excessive body roll and can worsen oversteer.",
+      "mechanics": "Softer rear ARB = more rear roll = less rear lateral grip = more rotation (paradoxically)."
+    },
+    {
+      "id": "entry_os_rebound_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Rebound Damping",
+      "display_name": "Increase Rear Rebound Damping",
+      "description": "Stiffens rear rebound to reduce rear lift and oversteer",
+      "applicable_scenarios": [
+        "entry_oversteer_low",
+        "entry_oversteer_high"
+      ],
+      "priority": 5,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase (stiffen)",
+        "range": "1-2 clicks or small increments",
+        "units": "N\u00b7s/mm or clicks"
+      },
+      "hint": "Stiffer rebound controls how fast the suspension rebounds, reducing rear lift under braking that can cause oversteer.",
+      "trade_offs": "Too stiff rebound makes the car bouncy and unsettled.",
+      "mechanics": "Rebound controls extension speed. Stiffer rebound = less rear lift = less oversteer tendency."
+    },
+    {
+      "id": "midcorner_os_arb_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Anti-Roll Bar (ARB)",
+      "display_name": "Soften Rear ARB",
+      "description": "Reduces rear ARB stiffness to mitigate mid-corner oversteer",
+      "applicable_scenarios": [
+        "apex_oversteer_low",
+        "apex_oversteer_high"
+      ],
+      "priority": 1,
+      "effectiveness": 7,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "1-3 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Softer rear ARB reduces rear grip in mid-corner, mitigating oversteer while maintaining front grip.",
+      "trade_offs": "Too soft makes the car unstable and can worsen oversteer.",
+      "mechanics": "Softer rear ARB = more rear roll = less rear lateral load = reduced oversteer tendency."
+    },
+    {
+      "id": "midcorner_os_diff_preload",
+      "category": "Differential",
+      "setting_name": "Diff Preload",
+      "display_name": "Increase Differential Preload",
+      "description": "Increases lock to improve rear grip and reduce oversteer",
+      "applicable_scenarios": [
+        "apex_oversteer_low",
+        "apex_oversteer_high"
+      ],
+      "priority": 2,
+      "effectiveness": 7,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase",
+        "range": "Small increments (5-10 Nm)",
+        "units": "Nm"
+      },
+      "hint": "Higher preload locks the diff more, giving the rear better traction and reducing oversteer.",
+      "trade_offs": "Too high preload makes the car understeer.",
+      "mechanics": "Higher preload = more lock = better rear traction = less rotation."
+    },
+    {
+      "id": "midcorner_os_spring_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Spring Rate",
+      "display_name": "Soften Rear Spring",
+      "description": "Reduces rear spring rate to allow better rear grip and reduce oversteer",
+      "applicable_scenarios": [
+        "apex_oversteer_low",
+        "apex_oversteer_high"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "Small decrements",
+        "units": "N/mm"
+      },
+      "hint": "Softer rear springs allow the rear to load and grip better during mid-corner, reducing oversteer.",
+      "trade_offs": "Too soft hurts stability and can cause oscillation.",
+      "mechanics": "Softer springs = more suspension compliance = better grip over bumps."
+    },
+    {
+      "id": "midcorner_os_ride_height_rear",
+      "category": "Aerodynamics",
+      "setting_name": "Rear Ride Height",
+      "display_name": "Lower Rear Ride Height",
+      "description": "Increases rear downforce to improve rear grip and reduce oversteer",
+      "applicable_scenarios": [
+        "apex_oversteer_low",
+        "apex_oversteer_high"
+      ],
+      "priority": 4,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Lower (decrease ride height)",
+        "range": "1-2 mm",
+        "units": "mm"
+      },
+      "hint": "Lowering the rear increases rear wing angle and rear downforce, loading the rear tires and reducing oversteer.",
+      "trade_offs": "Too much rear downforce can overheat tires and hurt balance.",
+      "mechanics": "Lower rear ride height = more rear wing angle = more rear downforce = better rear grip."
+    },
+    {
+      "id": "midcorner_os_camber_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Camber",
+      "display_name": "Reduce Rear Camber (less negative)",
+      "description": "Reduces rear camber angle to improve rear grip at mid-corner",
+      "applicable_scenarios": [
+        "apex_oversteer_low",
+        "apex_oversteer_high"
+      ],
+      "priority": 5,
+      "effectiveness": 5,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase (make less negative)",
+        "range": "Small adjustments (-0.2\u00b0 to -0.5\u00b0)",
+        "units": "degrees"
+      },
+      "hint": "Less negative camber can help the rear tires generate more grip by distributing load more evenly across the tire.",
+      "trade_offs": "Too little camber reduces mid-corner grip.",
+      "mechanics": "Camber affects tire load distribution. Less negative = more even load = sometimes better mid-corner grip."
+    },
+    {
+      "id": "exit_os_tc1",
+      "category": "Electronics",
+      "setting_name": "Traction Control Level 1 (TC1)",
+      "display_name": "Increase TC1 Setting",
+      "description": "Raises traction control to limit rear slip and prevent exit oversteer",
+      "applicable_scenarios": [
+        "exit_oversteer_low",
+        "exit_oversteer_high"
+      ],
+      "priority": 2,
+      "effectiveness": 8,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase",
+        "range": "+1 to +2 clicks",
+        "units": "Level or clicks"
+      },
+      "hint": "Higher TC1 cuts engine power more aggressively when wheels slip, preventing wheelspin and oversteer.",
+      "trade_offs": "Too high TC1 limits throttle response and acceleration.",
+      "mechanics": "TC1 controls engine power cut. Higher = more intervention = less wheelspin = more stability."
+    },
+    {
+      "id": "exit_os_toe_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Toe-In",
+      "display_name": "Increase Rear Toe-In",
+      "description": "Adds more rear toe-in to stiffen the rear and prevent exit oversteer",
+      "applicable_scenarios": [
+        "exit_oversteer_low",
+        "exit_oversteer_high"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase toe-in",
+        "range": "+0.20\u00b0 to +0.30\u00b0",
+        "units": "degrees"
+      },
+      "hint": "More rear toe-in stiffens the rear axle, reducing yaw sensitivity and oversteer on power.",
+      "trade_offs": "Too much toe hurts rotation and increases tire wear.",
+      "mechanics": "Toe-in stiffens the rear. More toe = stiffer = less yaw = less oversteer."
+    },
+    {
+      "id": "exit_os_rebound_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Rebound Damping",
+      "display_name": "Increase Rear Rebound Damping",
+      "description": "Stiffens rear rebound to improve stability under power application",
+      "applicable_scenarios": [
+        "exit_oversteer_low",
+        "exit_oversteer_high"
+      ],
+      "priority": 4,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase (stiffen)",
+        "range": "1-2 clicks",
+        "units": "N\u00b7s/mm or clicks"
+      },
+      "hint": "Stiffer rebound controls rear suspension bounce under power, improving stability and reducing oversteer.",
+      "trade_offs": "Too stiff makes the car bouncy and can hurt grip.",
+      "mechanics": "Stiffer rebound = less suspension oscillation = more stable platform for power application."
+    },
+    {
+      "id": "exit_os_spring_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Spring Rate",
+      "display_name": "Stiffen Rear Spring",
+      "description": "Increases rear spring stiffness to reduce squat and improve stability on power",
+      "applicable_scenarios": [
+        "exit_oversteer_low",
+        "exit_oversteer_high"
+      ],
+      "priority": 5,
+      "effectiveness": 5,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase (stiffen)",
+        "range": "Small increments",
+        "units": "N/mm"
+      },
+      "hint": "Stiffer rear springs reduce rear squat under acceleration, improving traction and stability.",
+      "trade_offs": "Too stiff reduces compliance and can hurt grip over bumps.",
+      "mechanics": "Stiffer springs = less suspension movement = less squat = more stable platform."
+    },
+    {
+      "id": "rotation_lack_diff_preload",
+      "category": "Differential",
+      "setting_name": "Diff Preload",
+      "display_name": "Lower Differential Preload",
+      "description": "Reduces preload to improve off-throttle rotation",
+      "applicable_scenarios": [
+        "rotation_lack"
+      ],
+      "priority": 1,
+      "effectiveness": 8,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Decrease",
+        "range": "5-10 Nm reduction",
+        "units": "Nm"
+      },
+      "hint": "Lower preload allows the inside wheel to spin freely off-throttle, promoting rotation.",
+      "trade_offs": "Too low hurts traction.",
+      "mechanics": "Lower preload = less lock = inside wheel slips easier = better rotation."
+    },
+    {
+      "id": "rotation_lack_arb_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Anti-Roll Bar (ARB)",
+      "display_name": "Stiffen Rear ARB",
+      "description": "Increases rear ARB to improve cornering stiffness and aid rotation",
+      "applicable_scenarios": [
+        "rotation_lack"
+      ],
+      "priority": 2,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase (stiffen)",
+        "range": "1-2 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Stiffer rear ARB reduces rear roll and can help the car turn in more decisively.",
+      "trade_offs": "Too stiff can make exit oversteer worse.",
+      "mechanics": "Stiffer rear ARB = less rear roll = stiffer cornering = better turn-in."
+    },
+    {
+      "id": "rotation_lack_arb_front",
+      "category": "Suspension",
+      "setting_name": "Front Anti-Roll Bar (ARB)",
+      "display_name": "Soften Front ARB",
+      "description": "Reduces front ARB to free up the front and aid initial turn-in",
+      "applicable_scenarios": [
+        "rotation_lack"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "1-2 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Softer front ARB allows more front grip by reducing roll stiffness at the front.",
+      "trade_offs": "Too soft front ARB can hurt mid-corner stability.",
+      "mechanics": "Softer front ARB = more front load = better front grip = better turn-in."
+    },
+    {
+      "id": "rotation_lack_brake_bias",
+      "category": "Electronics",
+      "setting_name": "Brake Bias",
+      "display_name": "Shift Brake Bias Rearward",
+      "description": "Moves brake bias toward rear to maintain rotation capability under braking",
+      "applicable_scenarios": [
+        "rotation_lack"
+      ],
+      "priority": 4,
+      "effectiveness": 5,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Shift rearward (decrease front %)",
+        "range": "-0.5 to -1.0%",
+        "units": "percentage"
+      },
+      "hint": "Rearward bias reduces front loading under braking, allowing the car to maintain rotation through brake zones.",
+      "trade_offs": "Too much rearward bias can cause rear lockup.",
+      "mechanics": "Rearward bias = less front load under braking = easier rotation through brake zones."
+    },
+    {
+      "id": "rotation_lack_toe_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Toe-In",
+      "display_name": "Reduce Rear Toe-In",
+      "description": "Decreases rear toe to soften the rear and improve rotation feel",
+      "applicable_scenarios": [
+        "rotation_lack"
+      ],
+      "priority": 5,
+      "effectiveness": 5,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Reduce toe-in",
+        "range": "+0.15\u00b0 to +0.05\u00b0",
+        "units": "degrees"
+      },
+      "hint": "Less rear toe-in softens the rear response and makes the car more willing to rotate.",
+      "trade_offs": "Too little toe hurts stability.",
+      "mechanics": "Less toe-in = softer rear = more rotation."
+    },
+    {
+      "id": "excess_rotation_toe_rear",
+      "category": "Geometry",
+      "setting_name": "Rear Toe-In",
+      "display_name": "Add More Rear Toe-In",
+      "description": "Increases rear toe to stiffen the rear and reduce on-throttle rotation",
+      "applicable_scenarios": [
+        "rotation_excess"
+      ],
+      "priority": 2,
+      "effectiveness": 7,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase toe-in",
+        "range": "+0.20\u00b0 to +0.35\u00b0",
+        "units": "degrees"
+      },
+      "hint": "More rear toe-in stiffens the rear axle, reducing yaw sensitivity and rotation.",
+      "trade_offs": "Too much toe hurts mid-corner rotation.",
+      "mechanics": "More toe-in = stiffer rear = less rotation."
+    },
+    {
+      "id": "excess_rotation_spring_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Spring Rate",
+      "display_name": "Stiffen Rear Spring",
+      "description": "Increases rear spring stiffness to reduce rotation and improve stability",
+      "applicable_scenarios": [
+        "rotation_excess"
+      ],
+      "priority": 3,
+      "effectiveness": 6,
+      "difficulty": "medium",
+      "adjustment": {
+        "direction": "Increase (stiffen)",
+        "range": "Small increments",
+        "units": "N/mm"
+      },
+      "hint": "Stiffer rear springs reduce suspension movement and improve stability on power.",
+      "trade_offs": "Too stiff can hurt grip.",
+      "mechanics": "Stiffer springs = less compliance = stiffer platform = less rotation."
+    },
+    {
+      "id": "excess_rotation_tc1",
+      "category": "Electronics",
+      "setting_name": "Traction Control Level 1 (TC1)",
+      "display_name": "Increase TC1 Setting",
+      "description": "Raises traction control to limit wheelspin and on-throttle rotation",
+      "applicable_scenarios": [
+        "rotation_excess"
+      ],
+      "priority": 4,
+      "effectiveness": 7,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Increase",
+        "range": "+1 to +3 clicks",
+        "units": "Level or clicks"
+      },
+      "hint": "Higher TC1 limits power delivery when wheels slip, preventing excessive rotation and wheelspin.",
+      "trade_offs": "Too high TC1 limits throttle response.",
+      "mechanics": "Higher TC1 = more power cut = less wheelspin = less rotation."
+    },
+    {
+      "id": "excess_rotation_arb_rear",
+      "category": "Suspension",
+      "setting_name": "Rear Anti-Roll Bar (ARB)",
+      "display_name": "Soften Rear ARB",
+      "description": "Reduces rear ARB to allow more rear grip and reduce rotation tendency",
+      "applicable_scenarios": [
+        "rotation_excess"
+      ],
+      "priority": 5,
+      "effectiveness": 5,
+      "difficulty": "easy",
+      "adjustment": {
+        "direction": "Decrease (soften)",
+        "range": "1-2 clicks",
+        "units": "Clicks or spring rate"
+      },
+      "hint": "Softer rear ARB allows more rear load and compliance, improving traction and reducing yaw.",
+      "trade_offs": "Too soft can worsen oversteer.",
+      "mechanics": "Softer rear ARB = more rear compliance = more grip = less rotation."
+    }
+  ],
+  "scenarios": {
+    "entry_understeer_low": {
+      "id": "entry_us_low",
+      "name": "Entry Understeer (Low-Speed Corners)",
+      "display_name": "Entry Understeer - Low Speed",
+      "description": "Car resists turning into the corner at low speeds; feels dull and heavy on initial steering input",
+      "phase": "Entry (turn-in)",
+      "speed_category": "low",
+      "condition": "understeer",
+      "typical_feel": "Front feels numb, needs to point steering wheel too much, car plows straight",
+      "recommendations": [
+        "entry_us_toe_front",
+        "entry_us_brake_bias",
+        "entry_us_bump_damping_front",
+        "entry_us_arb_front",
+        "entry_us_diff_preload",
+        "entry_us_ride_height"
+      ]
+    },
+    "entry_understeer_high": {
+      "id": "entry_us_high",
+      "name": "Entry Understeer (High-Speed Corners)",
+      "display_name": "Entry Understeer - High Speed",
+      "description": "Car resists turning into high-speed corners; significant push on initial steering input",
+      "phase": "Entry (turn-in)",
+      "speed_category": "high",
+      "condition": "understeer",
+      "typical_feel": "Strong push on entry, requires aggressive steering to point the car",
+      "recommendations": [
+        "entry_us_toe_front",
+        "entry_us_brake_bias",
+        "entry_us_bump_damping_front",
+        "entry_us_arb_front",
+        "entry_us_diff_preload",
+        "entry_us_ride_height"
+      ]
+    },
+    "apex_understeer_low": {
+      "id": "apex_us_low",
+      "name": "Mid-Corner Understeer (Low-Speed)",
+      "display_name": "Mid-Corner Understeer - Low Speed",
+      "description": "Car washes wide with constant throttle; feels heavy and heavy mid-corner in low-speed turns",
+      "phase": "Apex (mid-corner)",
+      "speed_category": "low",
+      "condition": "understeer",
+      "typical_feel": "Car won't rotate, keeps running wide, difficult to place the nose",
+      "recommendations": [
+        "midcorner_us_arb",
+        "midcorner_us_ride_height_rear",
+        "midcorner_us_toe_rear",
+        "midcorner_us_diff_preload",
+        "midcorner_us_camber",
+        "midcorner_us_spring_front"
+      ]
+    },
+    "apex_understeer_high": {
+      "id": "apex_us_high",
+      "name": "Mid-Corner Understeer (High-Speed)",
+      "display_name": "Mid-Corner Understeer - High Speed",
+      "description": "Car washes wide at mid-corner on faster turns; won't rotate with constant mid-range throttle",
+      "phase": "Apex (mid-corner)",
+      "speed_category": "high",
+      "condition": "understeer",
+      "typical_feel": "Rear grips too well, front can't keep up, consistent pushing",
+      "recommendations": [
+        "midcorner_us_arb",
+        "midcorner_us_ride_height_rear",
+        "midcorner_us_toe_rear",
+        "midcorner_us_diff_preload",
+        "midcorner_us_camber",
+        "midcorner_us_spring_front"
+      ]
+    },
+    "exit_understeer_low": {
+      "id": "exit_us_low",
+      "name": "Exit Understeer (Low-Speed)",
+      "display_name": "Exit Understeer - Low Speed",
+      "description": "Car pushes wide as you apply throttle in low-speed corners; rear grips too well",
+      "phase": "Exit (on-throttle)",
+      "speed_category": "low",
+      "condition": "understeer",
+      "typical_feel": "Rear hooks up well, front can't keep up, pushes wide on power",
+      "recommendations": [
+        "exit_us_toe_rear",
+        "exit_us_tc1",
+        "exit_us_arb_rear",
+        "exit_us_bump_damping_rear",
+        "exit_us_spring_rear"
+      ]
+    },
+    "exit_understeer_high": {
+      "id": "exit_us_high",
+      "name": "Exit Understeer (High-Speed)",
+      "display_name": "Exit Understeer - High Speed",
+      "description": "Car pushes wide on power application in high-speed corners; rear traction too good",
+      "phase": "Exit (on-throttle)",
+      "speed_category": "high",
+      "condition": "understeer",
+      "typical_feel": "Difficult to place the car on exit, pushing wide when applying power",
+      "recommendations": [
+        "exit_us_toe_rear",
+        "exit_us_tc1",
+        "exit_us_arb_rear",
+        "exit_us_bump_damping_rear",
+        "exit_us_spring_rear"
+      ]
+    },
+    "entry_oversteer_low": {
+      "id": "entry_os_low",
+      "name": "Entry Oversteer (Low-Speed)",
+      "display_name": "Entry Oversteer - Low Speed",
+      "description": "Rear comes around too aggressively on entry during trail braking in low-speed corners",
+      "phase": "Entry (turn-in)",
+      "speed_category": "low",
+      "condition": "oversteer",
+      "typical_feel": "Rear snappy, requires correction, feels twitchy on brake release",
+      "recommendations": [
+        "entry_os_brake_bias",
+        "entry_os_diff_preload",
+        "entry_os_toe_rear",
+        "entry_os_arb_rear",
+        "entry_os_rebound_rear"
+      ]
+    },
+    "entry_oversteer_high": {
+      "id": "entry_os_high",
+      "name": "Entry Oversteer (High-Speed)",
+      "display_name": "Entry Oversteer - High Speed",
+      "description": "Rear snaps excessively on entry during trail braking in high-speed corners",
+      "phase": "Entry (turn-in)",
+      "speed_category": "high",
+      "condition": "oversteer",
+      "typical_feel": "Aggressive rear rotation, hard to control, dangerous snap",
+      "recommendations": [
+        "entry_os_brake_bias",
+        "entry_os_diff_preload",
+        "entry_os_toe_rear",
+        "entry_os_arb_rear",
+        "entry_os_rebound_rear"
+      ]
+    },
+    "apex_oversteer_low": {
+      "id": "apex_os_low",
+      "name": "Mid-Corner Oversteer (Low-Speed)",
+      "display_name": "Mid-Corner Oversteer - Low Speed",
+      "description": "Rear becomes loose mid-corner in low-speed turns with constant throttle",
+      "phase": "Apex (mid-corner)",
+      "speed_category": "low",
+      "condition": "oversteer",
+      "typical_feel": "Rear steps out, needs correction, nervous feeling",
+      "recommendations": [
+        "midcorner_os_arb_rear",
+        "midcorner_os_diff_preload",
+        "midcorner_os_spring_rear",
+        "midcorner_os_ride_height_rear",
+        "midcorner_os_camber_rear"
+      ]
+    },
+    "apex_oversteer_high": {
+      "id": "apex_os_high",
+      "name": "Mid-Corner Oversteer (High-Speed)",
+      "display_name": "Mid-Corner Oversteer - High Speed",
+      "description": "Rear becomes unstable mid-corner at high speeds; significant oversteer tendency",
+      "phase": "Apex (mid-corner)",
+      "speed_category": "high",
+      "condition": "oversteer",
+      "typical_feel": "Rear swings out aggressively, hard to catch, risky",
+      "recommendations": [
+        "midcorner_os_arb_rear",
+        "midcorner_os_diff_preload",
+        "midcorner_os_spring_rear",
+        "midcorner_os_ride_height_rear",
+        "midcorner_os_camber_rear"
+      ]
+    },
+    "exit_oversteer_low": {
+      "id": "exit_os_low",
+      "name": "Exit Oversteer (Low-Speed)",
+      "display_name": "Exit Oversteer - Low Speed",
+      "description": "Rear slides out on power application in low-speed corners",
+      "phase": "Exit (on-throttle)",
+      "speed_category": "low",
+      "condition": "oversteer",
+      "typical_feel": "Wheelspin, rear snappy, difficulty getting power down",
+      "recommendations": [
+        "exit_os_tc1",
+        "exit_os_toe_rear",
+        "exit_os_rebound_rear",
+        "exit_os_spring_rear"
+      ]
+    },
+    "exit_oversteer_high": {
+      "id": "exit_os_high",
+      "name": "Exit Oversteer (High-Speed)",
+      "display_name": "Exit Oversteer - High Speed",
+      "description": "Rear becomes unstable on power application in high-speed corners",
+      "phase": "Exit (on-throttle)",
+      "speed_category": "high",
+      "condition": "oversteer",
+      "typical_feel": "Dangerous snap on throttle, difficult to control, big opposite lock needed",
+      "recommendations": [
+        "exit_os_tc1",
+        "exit_os_toe_rear",
+        "exit_os_rebound_rear",
+        "exit_os_spring_rear"
+      ]
+    },
+    "rotation_lack": {
+      "id": "rotation_lack",
+      "name": "Lack of Off-Throttle Rotation",
+      "display_name": "Poor Off-Throttle Rotation",
+      "description": "Car feels stuck; doesn't rotate well when off throttle or trail braking",
+      "phase": "All phases",
+      "speed_category": "all",
+      "condition": "rotation_issue",
+      "typical_feel": "Car feels heavy and unresponsive, difficult to point through slow corners",
+      "recommendations": [
+        "rotation_lack_diff_preload",
+        "rotation_lack_arb_rear",
+        "rotation_lack_arb_front",
+        "rotation_lack_brake_bias",
+        "rotation_lack_toe_rear"
+      ]
+    },
+    "rotation_excess": {
+      "id": "rotation_excess",
+      "name": "Too Much On-Throttle Rotation",
+      "display_name": "Excessive On-Throttle Rotation",
+      "description": "Car over-rotates on power; difficult to manage, unstable on acceleration",
+      "phase": "All phases",
+      "speed_category": "all",
+      "condition": "rotation_issue",
+      "typical_feel": "Rear slides too easily, needs constant correction, twitchy feel",
+      "recommendations": [
+        "excess_rotation_toe_rear",
+        "excess_rotation_spring_rear",
+        "excess_rotation_tc1",
+        "excess_rotation_arb_rear"
+      ]
+    }
+  },
+  "general_symptoms": {
+    "braking_instability": {
+      "id": "braking_instability",
+      "name": "Braking Instability",
+      "description": "Car becomes unstable or feels unpredictable during heavy braking",
+      "category": "general",
+      "recommendations": [
+        "entry_os_brake_bias",
+        "entry_os_rebound_rear"
+      ]
+    },
+    "power_wheelspin": {
+      "id": "power_wheelspin",
+      "name": "Power Wheelspin",
+      "description": "Excessive wheel spin when applying throttle; difficulty getting traction",
+      "category": "general",
+      "recommendations": [
+        "exit_os_tc1",
+        "exit_os_spring_rear"
+      ]
+    },
+    "straight_line_instability": {
+      "id": "straight_line_instability",
+      "name": "Straight-Line Instability",
+      "description": "Car feels unstable or wobbly on straights; nervous feeling",
+      "category": "general",
+      "recommendations": [
+        "entry_os_toe_rear",
+        "midcorner_os_arb_rear"
+      ]
+    },
+    "bumps_kerbs_issues": {
+      "id": "bumps_kerbs_issues",
+      "name": "Bumps & Kerbs Issues",
+      "description": "Car unsettled by track bumps or aggressive kerb strikes",
+      "category": "general",
+      "recommendations": [
+        "entry_us_bump_damping_front",
+        "exit_us_bump_damping_rear"
+      ]
+    },
+    "aero_bottoming": {
+      "id": "aero_bottoming",
+      "name": "Aero Bottoming",
+      "description": "Car bottoming out; too aggressive aero rake",
+      "category": "general",
+      "recommendations": [
+        "midcorner_us_ride_height_rear",
+        "entry_us_ride_height"
+      ]
+    },
+    "tire_temperature_balance": {
+      "id": "tire_temperature_balance",
+      "name": "Tire Temperature Balance Issues",
+      "description": "Tires heating unevenly; front too hot or rear too cold",
+      "category": "general",
+      "recommendations": [
+        "midcorner_us_camber",
+        "midcorner_us_arb"
+      ]
+    },
+    "tire_overheating": {
+      "id": "tire_overheating",
+      "name": "Tire Overheating",
+      "description": "Tires overheating; too much load or pressure",
+      "category": "general",
+      "recommendations": [
+        "entry_us_toe_front",
+        "midcorner_us_camber"
+      ]
+    },
+    "tire_underheating": {
+      "id": "tire_underheating",
+      "name": "Tire Underheating",
+      "description": "Tires not reaching optimal temperature; low grip on cold tires",
+      "category": "general",
+      "recommendations": [
+        "entry_us_brake_bias",
+        "midcorner_us_arb"
+      ]
+    },
+    "downshift_oversteer": {
+      "id": "downshift_oversteer",
+      "name": "Downshift Oversteer",
+      "description": "Rear becomes unstable during gear changes; engine braking causes oversteer",
+      "category": "general",
+      "recommendations": [
+        "entry_os_rebound_rear",
+        "entry_os_brake_bias"
+      ]
+    }
+  },
+  "setup_categories": {
+    "Aerodynamics": {
+      "id": "aero",
+      "name": "Aerodynamics",
+      "description": "Front and rear wing angles, ride heights, and downforce balance",
+      "items": [
+        "Rear Wing Angle",
+        "Front Ride Height",
+        "Rear Ride Height",
+        "Aero Rake"
+      ]
+    },
+    "Suspension": {
+      "id": "susp",
+      "name": "Suspension",
+      "description": "Spring rates, anti-roll bars, damping, and height adjustments",
+      "items": [
+        "Front Spring Rate",
+        "Rear Spring Rate",
+        "Front ARB (Anti-Roll Bar)",
+        "Rear ARB",
+        "Front Bump Damping",
+        "Rear Bump Damping",
+        "Front Rebound Damping",
+        "Rear Rebound Damping"
+      ]
+    },
+    "Geometry": {
+      "id": "geom",
+      "name": "Geometry",
+      "description": "Toe, camber, caster, and ride height settings",
+      "items": [
+        "Front Toe",
+        "Rear Toe",
+        "Front Camber",
+        "Rear Camber",
+        "Caster"
+      ]
+    },
+    "Differential": {
+      "id": "diff",
+      "name": "Differential",
+      "description": "Differential preload adjustment",
+      "items": [
+        "Preload"
+      ]
+    },
+    "Electronics": {
+      "id": "elec",
+      "name": "Electronics",
+      "description": "Traction control, ABS and brake bias adjustments",
+      "items": [
+        "TC1 (Traction Control Level 1)",
+        "TC2 (Traction Control Level 2)",
+        "ABS Adjustment",
+        "Brake Bias"
+      ]
+    }
+  },
+  "tips": [
+    "Focus on one issue at a time - don't select multiple problems simultaneously",
+    "Make incremental changes - Apply 1-2 suggestions, test, then adjust further",
+    "Test thoroughly - Run multiple laps to confirm improvements are real",
+    "Track conditions matter - Weather and temperature significantly affect setup effectiveness",
+    "Document your setups - Use the session save feature to keep notes and compare",
+    "Compare lap times - Use telemetry to verify improvements objectively",
+    "Warm up your tires - Cold tires behave differently; get multiple lap baseline",
+    "Adjust one variable at a time - Changing multiple things at once makes diagnosis harder",
+    "Understand trade-offs - Most adjustments help one area and hurt another; balance is key",
+    "Learn the car - Spend time understanding how your specific car responds to changes"
+  ]
+}
